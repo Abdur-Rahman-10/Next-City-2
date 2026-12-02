@@ -1,0 +1,8 @@
+{
+  "name": "NEXT CITY",
+  "description": "Interactive 3D open-world city game and Android hardware compatibility benchmark suite with live scalability profiles and Google Drive report sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
